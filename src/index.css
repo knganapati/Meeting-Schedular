@@ -1,0 +1,75 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #00F296;
+  --color-primary-dark: #00D182;
+  --color-primary-light: #33F5AB;
+  --color-navy: #0A0B10;
+  --color-navy-900: #0A0B10;
+  --color-navy-800: #14161F;
+  --color-navy-700: #1C1F2B;
+}
+
+:root {
+  --primary: #00F296;
+  --primary-glow: rgba(0, 242, 150, 0.3);
+  --navy-900: #0A0B10;
+  --navy-800: #14161F;
+  --navy-700: #1C1F2B;
+}
+
+body {
+  margin: 0;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background-color: var(--navy-900);
+  color: #FFFFFF;
+}
+
+.glass-panel {
+  background: rgba(20, 22, 31, 0.7);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.btn-primary {
+  @apply bg-primary hover:bg-primary-dark text-black font-semibold py-2 px-6 rounded-lg transition-all duration-200 transform hover:scale-[1.02] active:scale-[0.98];
+}
+
+.input-field {
+  @apply bg-navy-800 border border-white/10 rounded-lg py-2 px-4 focus:outline-none focus:border-primary transition-colors;
+}
+
+.custom-scrollbar::-webkit-scrollbar {
+  width: 4px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 2px;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--navy-900);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--navy-700);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #2D3142;
+}
